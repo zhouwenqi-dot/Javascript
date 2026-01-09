@@ -1,0 +1,1 @@
+var myList = [["egg",3],["beer",4],["chips",5]]
